@@ -1,20 +1,28 @@
-# ¡Hola! Soy Mauricio Berrios 👋
+# ¡Hola! Soy Mauricio Berríos 👋
 
-Radicado en Rancagua, Chile. Mi formación académica es diversa: soy **Tecnólogo Médico** con mención en laboratorio clínico y también **Antropólogo Físico**. 
+Radicado en Rancagua, Chile. Soy **Tecnólogo Médico** (mención Laboratorio Clínico, Hematología y Banco de Sangre) y **Antropólogo Físico**, con experiencia en Unidades de Medicina Transfusional (UMT), hemovigilancia, gestión de calidad en salud y sistemas LIS/HIS (*e-Delphyn*).
 
-Mi experiencia laboral previa se ha centrado principalmente en el área de laboratorio clínico, donde desarrollé un fuerte enfoque analítico y metódico. Actualmente me encuentro en una etapa de transición y crecimiento profesional, enfocando mi tiempo en entrar al mundo de la tecnología gracias a un **Bootcamp de desarrollo Fullstack**. Estoy muy motivado por aplicar mis conocimientos científicos al código y seguir aprendiendo.
+Combino mi criterio clínico y operacional con **analítica de datos, desarrollo asistido por IA y gestión de proyectos** para construir soluciones aplicadas al sector salud (*HealthTech*). Me interesa especialmente transformar datos operacionales y normativos (como los reportes REM 25) en herramientas claras de apoyo a la gestión clínica.
 
 ---
 
-### 🚀 Tecnologías y Herramientas
-*Actualmente aprendiendo y desarrollando con:*
-- Python & Django
-- HTML5, CSS3 & JavaScript
-- Git & GitHub
-- Bases de datos (SQLite / PostgreSQL)
+### 🛠️ Stack y Enfoque Actual
 
-### 💻 Mis Proyectos Recientes
-- **[Proyecto OnlyFlans](https://github.com/MauricioEBH6/proyecto-onlyflans.git)**: Aplicación web desarrollada como parte de mi evaluación de Bootcamp, aplicando buenas prácticas y correcciones de código.
+* **Datos y Desarrollo:** Python (Pandas, Streamlit), SQL / SQLite / PostgreSQL, Excel Avanzado, Git & GitHub.
+* **Visualización y BI:** Power BI, Tableau.
+* **Dominio Clínico y Salud Digital:** Medicina Transfusional, Donación de Sangre, Hemovigilancia, Gestión de Calidad, Normativa MINSAL (REM 25), Privacidad de Datos.
+* **Base Web / Complementaria:** HTML5, CSS3, JavaScript, Django.
 
-### 📫 Cómo contactarme
-- **LinkedIn:** [Haz clic aquí para ver mi perfil](https://www.linkedin.com/in/mauricio-berrios-herrera-440a9b215)
+---
+
+### 💻 Proyectos Destacados
+
+* **[healthtech-blood-donor-analytics](https://github.com/MauricioEBH6/healthtech-blood-donor-analytics)**: Aplicación web en Python, Streamlit y SQLite para el control operacional de colectas de sangre y automatización de estadísticas mensuales **REM 25** (donantes aceptados, contraindicaciones y hemovigilancia/RAD), con validación de reglas clínicas y dataset sintético de prueba (~5.000 registros).
+* **[proyecto-onlyflans](https://github.com/MauricioEBH6/proyecto-onlyflans.git)**: Aplicación web desarrollada con Python/Django como parte de mi formación en desarrollo de aplicaciones y buenas prácticas de código.
+
+---
+
+### 📫 Contacto
+
+* **LinkedIn:** [Mauricio Berríos Herrera](https://www.linkedin.com/in/mauricio-berrios-herrera-440a9b215)
+* **GitHub:** [MauricioEBH6](https://github.com/MauricioEBH6)
